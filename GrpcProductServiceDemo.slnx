@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GrpcProductService/GrpcProductService.csproj" />
+  <Project Path="WebApiGrpcProductClient/WebApiGrpcProductClient.csproj" />
+</Solution>
